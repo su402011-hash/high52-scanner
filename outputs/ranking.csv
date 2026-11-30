@@ -29,35 +29,35 @@ US,MRNA,Moderna,17
 US,RVTY,Revvity,17
 US,BDX,Becton Dickinson,16
 US,WAT,Waters Corporation,16
+US,BIIB,Biogen,15
 US,CVX,Chevron Corporation,15
 US,MTD,Mettler Toledo,15
 US,V,Visa Inc.,15
-US,BIIB,Biogen,14
 US,BRK-B,Berkshire Hathaway,14
 US,TMO,Thermo Fisher Scientific,14
 US,A,Agilent Technologies,13
 US,AMGN,Amgen,13
 US,FTNT,Fortinet,13
 US,IQV,IQVIA,13
+US,TECH,Bio-Techne,13
 US,VTRS,Viatris,13
+US,AIZ,Assurant,12
 US,DELL,Dell Technologies,12
 US,MA,Mastercard,12
-US,TECH,Bio-Techne,12
 US,ABBV,AbbVie,11
 US,ADP,Automatic Data Processing,11
-US,AIZ,Assurant,11
 US,APA,APA Corporation,11
 US,FAST,Fastenal,11
 US,KDP,Keurig Dr Pepper,11
 US,KO,Coca-Cola Company (The),11
 US,PFE,Pfizer,11
+US,REGN,Regeneron Pharmaceuticals,11
 US,BBY,Best Buy,10
 US,EOG,EOG Resources,10
 US,FFIV,"F5, Inc.",10
 US,HAS,Hasbro,10
 US,NTAP,NetApp,10
 US,P,Everpure,10
-US,REGN,Regeneron Pharmaceuticals,10
 US,SCHW,Charles Schwab Corporation,10
 US,XOM,ExxonMobil,10
 US,AAPL,Apple Inc.,9
@@ -77,6 +77,7 @@ US,EG,Everest Group,8
 US,HPQ,HP Inc.,8
 US,JNJ,Johnson & Johnson,8
 US,LLY,Lilly (Eli),8
+US,MRSH,Marsh McLennan,8
 US,PANW,Palo Alto Networks,8
 US,WST,West Pharmaceutical Services,8
 US,AMD,Advanced Micro Devices,7
@@ -84,17 +85,16 @@ US,AMP,Ameriprise Financial,7
 US,AWK,American Water Works,7
 US,CAH,Cardinal Health,7
 US,CPAY,Corpay,7
+US,DIS,Walt Disney Company (The),7
 US,ED,Consolidated Edison,7
 US,EW,Edwards Lifesciences,7
 US,HPE,Hewlett Packard Enterprise,7
 US,MRK,Merck & Co.,7
-US,MRSH,Marsh McLennan,7
 US,ZBRA,Zebra Technologies,7
 US,ABNB,Airbnb,6
 US,ANET,Arista Networks,6
 US,CDW,CDW Corporation,6
 US,CTAS,Cintas,6
-US,DIS,Walt Disney Company (The),6
 US,ETN,Eaton Corporation,6
 US,EXPE,Expedia Group,6
 US,GILD,Gilead Sciences,6
@@ -111,6 +111,7 @@ US,EMR,Emerson Electric,5
 US,GPN,Global Payments,5
 US,HLT,Hilton Worldwide,5
 US,MCK,McKesson,5
+US,MSI,Motorola Solutions,5
 US,NDSN,Nordson Corporation,5
 US,OMC,Omnicom Group,5
 US,URI,United Rentals,5
@@ -130,7 +131,6 @@ US,JCI,Johnson Controls,4
 US,JPM,JPMorgan Chase,4
 US,KEYS,Keysight Technologies,4
 US,LITE,Lumentum,4
-US,MSI,Motorola Solutions,4
 US,PFG,Principal Financial Group,4
 US,PKG,Packaging Corporation of America,4
 US,RJF,Raymond James Financial,4
