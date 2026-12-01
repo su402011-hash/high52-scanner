@@ -1,8 +1,11 @@
 ﻿date,market,ticker,name,high,close,change_pct
-2026-11-30,US,AIZ,Assurant,330.0,325.33,-0.87
-2026-11-30,US,BIIB,Biogen,269.98,260.3,-1.47
-2026-11-30,US,DIS,Walt Disney Company (The),128.13,127.79,0.43
-2026-11-30,US,MRSH,Marsh McLennan,219.1,214.97,-1.41
-2026-11-30,US,MSI,Motorola Solutions,548.49,546.5,0.31
-2026-11-30,US,REGN,Regeneron Pharmaceuticals,999.49,972.7,-1.96
-2026-11-30,US,TECH,Bio-Techne,72.91,72.9,0.12
+2026-12-01,JP,8766.T,東京海上HD,615.7,613.4,2.97
+2026-11-30,US,AIZ,Assurant,330.0,324.03,-1.26
+2026-11-30,US,BIIB,Biogen,269.98,260.89,-1.25
+2026-11-30,US,DIS,Walt Disney Company (The),128.72,128.59,1.06
+2026-11-30,US,DRI,Darden Restaurants,244.51,244.26,0.41
+2026-11-30,US,MRSH,Marsh McLennan,219.1,214.75,-1.51
+2026-11-30,US,MSI,Motorola Solutions,548.49,546.75,0.35
+2026-11-30,US,REGN,Regeneron Pharmaceuticals,999.49,969.6,-2.27
+2026-11-30,US,TECH,Bio-Techne,72.94,72.88,0.08
+2026-11-30,US,VRSN,Verisign,324.67,323.26,0.96
