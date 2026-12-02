@@ -1,0 +1,9 @@
+﻿date,market,ticker,name,high,close,change_pct
+2026-12-02,JP,8766.T,東京海上HD,616.5,599.4,-2.28
+2026-12-01,US,DIS,Walt Disney Company (The),131.59,130.98,1.86
+2026-12-01,US,DRI,Darden Restaurants,244.53,243.26,-0.41
+2026-12-01,US,LYV,Live Nation Entertainment,190.54,189.09,2.88
+2026-12-01,US,MSI,Motorola Solutions,551.72,546.17,-0.11
+2026-12-01,US,NDAQ,"Nasdaq, Inc.",111.79,111.29,1.75
+2026-12-01,US,TECH,Bio-Techne,73.0,72.99,0.15
+2026-12-01,US,VRSN,Verisign,327.88,327.87,1.43
