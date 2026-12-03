@@ -21,15 +21,15 @@ US,VLO,Valero Energy,28
 US,PSX,Phillips 66,25
 US,COP,ConocoPhillips,19
 US,CRL,Charles River Laboratories,19
+US,EXPD,Expeditors International,19
 US,CRWD,CrowdStrike,18
 US,DGX,Quest Diagnostics,18
-US,EXPD,Expeditors International,18
 US,LH,Labcorp,18
 US,MRNA,Moderna,17
 US,RVTY,Revvity,17
 US,WAT,Waters Corporation,17
 US,BDX,Becton Dickinson,16
-US,BIIB,Biogen,15
+US,BIIB,Biogen,16
 US,CVX,Chevron Corporation,15
 US,MTD,Mettler Toledo,15
 US,V,Visa Inc.,15
@@ -61,6 +61,7 @@ US,HAS,Hasbro,10
 US,NTAP,NetApp,10
 US,P,Everpure,10
 US,SCHW,Charles Schwab Corporation,10
+US,TGT,Target Corporation,10
 US,XOM,ExxonMobil,10
 US,AAPL,Apple Inc.,9
 US,CNC,Centene Corporation,9
@@ -68,57 +69,57 @@ US,DIS,Walt Disney Company (The),9
 US,DXCM,Dexcom,9
 US,IFF,International Flavors & Fragrances,9
 US,IVZ,Invesco,9
+US,PANW,Palo Alto Networks,9
 US,SWK,Stanley Black & Decker,9
-US,TGT,Target Corporation,9
 US,VLTO,Veralto,9
 US,VRTX,Vertex Pharmaceuticals,9
 US,WSM,"Williams-Sonoma, Inc.",9
+US,AWK,American Water Works,8
 US,BAC,Bank of America,8
 US,EG,Everest Group,8
 US,HPQ,HP Inc.,8
 US,JNJ,Johnson & Johnson,8
 US,LLY,Lilly (Eli),8
 US,MRSH,Marsh McLennan,8
-US,PANW,Palo Alto Networks,8
+US,MSI,Motorola Solutions,8
 US,WST,West Pharmaceutical Services,8
 US,AMD,Advanced Micro Devices,7
 US,AMP,Ameriprise Financial,7
-US,AWK,American Water Works,7
 US,CAH,Cardinal Health,7
+US,CDW,CDW Corporation,7
 US,CPAY,Corpay,7
 US,ED,Consolidated Edison,7
 US,EW,Edwards Lifesciences,7
 US,HPE,Hewlett Packard Enterprise,7
 US,MRK,Merck & Co.,7
-US,MSI,Motorola Solutions,7
+US,PG,Procter & Gamble,7
 US,VRSN,Verisign,7
 US,ZBRA,Zebra Technologies,7
 US,ABNB,Airbnb,6
 US,ANET,Arista Networks,6
-US,CDW,CDW Corporation,6
 US,CTAS,Cintas,6
+US,EMR,Emerson Electric,6
 US,ETN,Eaton Corporation,6
 US,EXPE,Expedia Group,6
 US,GILD,Gilead Sciences,6
 US,ILMN,"Illumina, Inc.",6
 US,MET,MetLife,6
+US,NDSN,Nordson Corporation,6
 US,OMC,Omnicom Group,6
-US,PG,Procter & Gamble,6
 US,RSG,Republic Services,6
 US,TRGP,Targa Resources,6
 US,VEEV,Veeva Systems,6
 US,AJG,Arthur J. Gallagher & Co.,5
 US,ALLE,Allegion,5
 US,CHD,Church & Dwight,5
-US,EMR,Emerson Electric,5
 US,GPN,Global Payments,5
 US,HLT,Hilton Worldwide,5
 US,MCK,McKesson,5
-US,NDSN,Nordson Corporation,5
 US,URI,United Rentals,5
 US,USB,U.S. Bancorp,5
 US,XYZ,"Block, Inc.",5
 US,AME,Ametek,4
+US,APD,Air Products,4
 US,BEN,Franklin Resources,4
 US,CB,Chubb Limited,4
 US,COST,Costco,4
@@ -126,6 +127,7 @@ US,DDOG,Datadog,4
 US,DE,Deere & Company,4
 US,FDS,FactSet,4
 US,FTV,Fortive,4
+US,GEN,Gen Digital,4
 US,GRMN,Garmin,4
 US,HST,Host Hotels & Resorts,4
 US,ICE,Intercontinental Exchange,4
@@ -142,14 +144,12 @@ US,SOLV,Solventum,4
 US,TRV,Travelers Companies (The),4
 US,WRB,W. R. Berkley Corporation,4
 US,ACGL,Arch Capital Group,3
-US,APD,Air Products,3
 US,CBOE,Cboe Global Markets,3
 US,CL,Colgate-Palmolive,3
 US,DLTR,Dollar Tree,3
 US,EBAY,eBay Inc.,3
 US,ECL,Ecolab,3
 US,FCX,Freeport-McMoRan,3
-US,GEN,Gen Digital,3
 US,J,Jacobs Solutions,3
 US,MDLZ,Mondelez International,3
 US,MO,Altria,3
@@ -169,6 +169,7 @@ US,BMY,Bristol Myers Squibb,2
 US,BNY,BNY Mellon,2
 US,CFG,Citizens Financial Group,2
 US,CI,Cigna,2
+US,DD,DuPont,2
 US,EA,Electronic Arts,2
 US,ELV,Elevance Health,2
 US,EVRG,Evergy,2
@@ -197,7 +198,6 @@ US,AMZN,Amazon,1
 US,APH,Amphenol,1
 US,BALL,Ball Corporation,1
 US,CINF,Cincinnati Financial,1
-US,DD,DuPont,1
 US,DVA,DaVita,1
 US,FANG,Diamondback Energy,1
 US,GM,General Motors,1
@@ -211,6 +211,7 @@ US,MSFT,Microsoft,1
 US,NEM,Newmont,1
 US,NTRS,Northern Trust,1
 US,NWSA,News Corp (Class A),1
+US,OKTA,"Okta, Inc.",1
 US,PGR,Progressive Corporation,1
 US,PH,Parker Hannifin,1
 US,ROST,Ross Stores,1
