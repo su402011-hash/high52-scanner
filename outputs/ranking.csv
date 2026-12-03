@@ -1,11 +1,11 @@
 ﻿market,ticker,name,更新回数
-JP,4502.T,武田薬品,14
+JP,4502.T,武田薬品,15
 JP,9432.T,NTT,14
 JP,6098.T,リクルートHD,10
 JP,9101.T,日本郵船,10
+JP,4523.T,エーザイ,9
 JP,7267.T,ホンダ,9
 JP,2914.T,JT,8
-JP,4523.T,エーザイ,8
 JP,4661.T,OLC,8
 JP,8001.T,伊藤忠商事,7
 JP,6857.T,アドバンテスト,6
@@ -23,8 +23,8 @@ US,COP,ConocoPhillips,19
 US,CRL,Charles River Laboratories,19
 US,CRWD,CrowdStrike,18
 US,DGX,Quest Diagnostics,18
+US,EXPD,Expeditors International,18
 US,LH,Labcorp,18
-US,EXPD,Expeditors International,17
 US,MRNA,Moderna,17
 US,RVTY,Revvity,17
 US,WAT,Waters Corporation,17
@@ -43,12 +43,12 @@ US,IQV,IQVIA,13
 US,VTRS,Viatris,13
 US,AIZ,Assurant,12
 US,DELL,Dell Technologies,12
+US,DRI,Darden Restaurants,12
 US,MA,Mastercard,12
 US,REGN,Regeneron Pharmaceuticals,12
 US,ABBV,AbbVie,11
 US,ADP,Automatic Data Processing,11
 US,APA,APA Corporation,11
-US,DRI,Darden Restaurants,11
 US,FAST,Fastenal,11
 US,KDP,Keurig Dr Pepper,11
 US,KO,Coca-Cola Company (The),11
@@ -64,6 +64,7 @@ US,SCHW,Charles Schwab Corporation,10
 US,XOM,ExxonMobil,10
 US,AAPL,Apple Inc.,9
 US,CNC,Centene Corporation,9
+US,DIS,Walt Disney Company (The),9
 US,DXCM,Dexcom,9
 US,IFF,International Flavors & Fragrances,9
 US,IVZ,Invesco,9
@@ -73,7 +74,6 @@ US,VLTO,Veralto,9
 US,VRTX,Vertex Pharmaceuticals,9
 US,WSM,"Williams-Sonoma, Inc.",9
 US,BAC,Bank of America,8
-US,DIS,Walt Disney Company (The),8
 US,EG,Everest Group,8
 US,HPQ,HP Inc.,8
 US,JNJ,Johnson & Johnson,8
