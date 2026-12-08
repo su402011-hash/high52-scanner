@@ -1,0 +1,24 @@
+﻿date,market,ticker,name,high,close,change_pct
+2026-12-07,US,ADP,Automatic Data Processing,327.22,320.56,0.16
+2026-12-07,US,AJG,Arthur J. Gallagher & Co.,297.22,291.02,0.09
+2026-12-07,US,AWK,American Water Works,159.14,159.0,1.25
+2026-12-07,US,BBY,Best Buy,107.54,102.68,-2.77
+2026-12-07,US,CBOE,Cboe Global Markets,383.8,383.52,3.31
+2026-12-07,US,CHD,Church & Dwight,115.5,113.58,-0.6
+2026-12-07,US,DGX,Quest Diagnostics,274.88,270.64,0.1
+2026-12-07,US,DIS,Walt Disney Company (The),133.08,132.94,2.24
+2026-12-07,US,EXR,Extra Space Storage,163.74,161.2,-0.27
+2026-12-07,US,GEN,Gen Digital,32.9,31.55,-2.23
+2026-12-07,US,HST,Host Hotels & Resorts,26.19,25.85,0.19
+2026-12-07,US,LH,Labcorp,388.33,384.33,0.65
+2026-12-07,US,LYV,Live Nation Entertainment,193.93,191.37,-0.15
+2026-12-07,US,MA,Mastercard,682.16,674.55,0.97
+2026-12-07,US,MAS,Masco,88.6,85.7,-2.54
+2026-12-07,US,MO,Altria,80.31,79.22,-0.08
+2026-12-07,US,NDAQ,"Nasdaq, Inc.",113.67,112.36,1.01
+2026-12-07,US,OMC,Omnicom Group,95.75,94.44,1.04
+2026-12-07,US,PANW,Palo Alto Networks,476.0,455.14,-2.46
+2026-12-07,US,REGN,Regeneron Pharmaceuticals,1037.96,1035.23,1.61
+2026-12-07,US,SN,SharkNinja,269.33,264.23,0.58
+2026-12-07,US,TRGP,Targa Resources,316.71,309.38,-0.87
+2026-12-07,US,WELL,Welltower,258.23,254.49,0.15
