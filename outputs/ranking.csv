@@ -33,9 +33,9 @@ US,BDX,Becton Dickinson,16
 US,AMGN,Amgen,15
 US,CVX,Chevron Corporation,15
 US,MTD,Mettler Toledo,15
+US,REGN,Regeneron Pharmaceuticals,15
 US,V,Visa Inc.,15
 US,BRK-B,Berkshire Hathaway,14
-US,REGN,Regeneron Pharmaceuticals,14
 US,TECH,Bio-Techne,14
 US,TMO,Thermo Fisher Scientific,14
 US,A,Agilent Technologies,13
@@ -44,26 +44,26 @@ US,DRI,Darden Restaurants,13
 US,FTNT,Fortinet,13
 US,IQV,IQVIA,13
 US,MA,Mastercard,13
+US,NDAQ,"Nasdaq, Inc.",13
 US,VTRS,Viatris,13
 US,AIZ,Assurant,12
 US,BBY,Best Buy,12
 US,DELL,Dell Technologies,12
-US,NDAQ,"Nasdaq, Inc.",12
 US,ABBV,AbbVie,11
 US,APA,APA Corporation,11
+US,AWK,American Water Works,11
+US,DIS,Walt Disney Company (The),11
 US,FAST,Fastenal,11
 US,KDP,Keurig Dr Pepper,11
 US,KO,Coca-Cola Company (The),11
+US,PANW,Palo Alto Networks,11
 US,PFE,Pfizer,11
 US,TGT,Target Corporation,11
-US,AWK,American Water Works,10
-US,DIS,Walt Disney Company (The),10
 US,EOG,EOG Resources,10
 US,FFIV,"F5, Inc.",10
 US,HAS,Hasbro,10
 US,NTAP,NetApp,10
 US,P,Everpure,10
-US,PANW,Palo Alto Networks,10
 US,SCHW,Charles Schwab Corporation,10
 US,VLTO,Veralto,10
 US,XOM,ExxonMobil,10
@@ -74,6 +74,7 @@ US,IFF,International Flavors & Fragrances,9
 US,IVZ,Invesco,9
 US,MRSH,Marsh McLennan,9
 US,MSI,Motorola Solutions,9
+US,OMC,Omnicom Group,9
 US,SWK,Stanley Black & Decker,9
 US,VRTX,Vertex Pharmaceuticals,9
 US,WSM,"Williams-Sonoma, Inc.",9
@@ -84,7 +85,6 @@ US,EW,Edwards Lifesciences,8
 US,HPQ,HP Inc.,8
 US,JNJ,Johnson & Johnson,8
 US,LLY,Lilly (Eli),8
-US,OMC,Omnicom Group,8
 US,PG,Procter & Gamble,8
 US,VRSN,Verisign,8
 US,WST,West Pharmaceutical Services,8
@@ -94,6 +94,7 @@ US,AMP,Ameriprise Financial,7
 US,CAH,Cardinal Health,7
 US,CPAY,Corpay,7
 US,ED,Consolidated Edison,7
+US,GEN,Gen Digital,7
 US,HPE,Hewlett Packard Enterprise,7
 US,MRK,Merck & Co.,7
 US,TRGP,Targa Resources,7
@@ -106,13 +107,13 @@ US,CTAS,Cintas,6
 US,EMR,Emerson Electric,6
 US,ETN,Eaton Corporation,6
 US,EXPE,Expedia Group,6
-US,GEN,Gen Digital,6
 US,GILD,Gilead Sciences,6
 US,ILMN,"Illumina, Inc.",6
 US,MET,MetLife,6
 US,NDSN,Nordson Corporation,6
 US,RSG,Republic Services,6
 US,VEEV,Veeva Systems,6
+US,CBOE,Cboe Global Markets,5
 US,GPN,Global Payments,5
 US,HLT,Hilton Worldwide,5
 US,HST,Host Hotels & Resorts,5
@@ -125,7 +126,6 @@ US,AME,Ametek,4
 US,APD,Air Products,4
 US,BEN,Franklin Resources,4
 US,CB,Chubb Limited,4
-US,CBOE,Cboe Global Markets,4
 US,COST,Costco,4
 US,DDOG,Datadog,4
 US,DE,Deere & Company,4
@@ -141,6 +141,7 @@ US,MAS,Masco,4
 US,MO,Altria,4
 US,PFG,Principal Financial Group,4
 US,PKG,Packaging Corporation of America,4
+US,PTC,PTC Inc.,4
 US,RJF,Raymond James Financial,4
 US,ROP,Roper Technologies,4
 US,SJM,J.M. Smucker Company (The),4
@@ -161,7 +162,6 @@ US,NUE,Nucor,3
 US,NVDA,Nvidia,3
 US,OKE,Oneok,3
 US,PRU,Prudential Financial,3
-US,PTC,PTC Inc.,3
 US,RTX,RTX Corporation,3
 US,SBUX,Starbucks,3
 US,SWKS,Skyworks Solutions,3
