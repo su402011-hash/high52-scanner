@@ -117,6 +117,7 @@ US,CBOE,Cboe Global Markets,5
 US,GPN,Global Payments,5
 US,HLT,Hilton Worldwide,5
 US,HST,Host Hotels & Resorts,5
+US,ICE,Intercontinental Exchange,5
 US,LYV,Live Nation Entertainment,5
 US,MCK,McKesson,5
 US,URI,United Rentals,5
@@ -132,7 +133,6 @@ US,DE,Deere & Company,4
 US,FDS,FactSet,4
 US,FTV,Fortive,4
 US,GRMN,Garmin,4
-US,ICE,Intercontinental Exchange,4
 US,JCI,Johnson Controls,4
 US,JPM,JPMorgan Chase,4
 US,KEYS,Keysight Technologies,4
@@ -178,6 +178,7 @@ US,ELV,Elevance Health,2
 US,EVRG,Evergy,2
 US,GE,GE Aerospace,2
 US,HUM,Humana,2
+US,MAR,Marriott International,2
 US,META,Meta Platforms,2
 US,MMM,3M,2
 US,MSCI,MSCI,2
@@ -206,7 +207,6 @@ US,GWW,W. W. Grainger,1
 US,HSIC,Henry Schein,1
 US,HWM,Howmet Aerospace,1
 US,IBKR,Interactive Brokers,1
-US,MAR,Marriott International,1
 US,MNST,Monster Beverage,1
 US,MSFT,Microsoft,1
 US,NEM,Newmont,1

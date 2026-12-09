@@ -1,0 +1,12 @@
+﻿date,market,ticker,name,high,close,change_pct
+2026-12-08,US,AWK,American Water Works,159.3,157.53,-0.92
+2026-12-08,US,CBOE,Cboe Global Markets,389.27,388.74,1.36
+2026-12-08,US,DIS,Walt Disney Company (The),133.76,133.07,0.1
+2026-12-08,US,GEN,Gen Digital,33.07,32.81,3.99
+2026-12-08,US,ICE,Intercontinental Exchange,181.76,181.1,1.74
+2026-12-08,US,MAR,Marriott International,433.32,432.09,1.47
+2026-12-08,US,NDAQ,"Nasdaq, Inc.",117.13,116.02,3.26
+2026-12-08,US,OMC,Omnicom Group,96.03,94.92,0.51
+2026-12-08,US,PANW,Palo Alto Networks,481.24,471.11,3.51
+2026-12-08,US,PTC,PTC Inc.,197.15,196.9,0.4
+2026-12-08,US,REGN,Regeneron Pharmaceuticals,1061.95,1060.48,2.44
