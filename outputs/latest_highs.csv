@@ -1,12 +1,4 @@
 ﻿date,market,ticker,name,high,close,change_pct
-2026-12-09,US,CBOE,Cboe Global Markets,391.37,383.82,-1.27
-2026-12-09,US,DIS,Walt Disney Company (The),133.89,133.17,0.08
-2026-12-09,US,HST,Host Hotels & Resorts,26.21,25.66,-1.46
-2026-12-09,US,ICE,Intercontinental Exchange,184.95,184.09,1.65
-2026-12-09,US,LH,Labcorp,388.81,386.38,0.63
-2026-12-09,US,LYV,Live Nation Entertainment,196.62,193.55,0.62
-2026-12-09,US,MAR,Marriott International,435.5,426.33,-1.33
-2026-12-09,US,NDAQ,"Nasdaq, Inc.",117.92,115.96,-0.05
-2026-12-09,US,OMC,Omnicom Group,96.6,94.74,-0.19
-2026-12-09,US,REGN,Regeneron Pharmaceuticals,1068.0,1052.01,-0.8
-2026-12-09,US,YUM,Yum! Brands,170.83,169.14,0.36
+2026-12-11,US,AWK,American Water Works,160.01,157.89,-0.14
+2026-12-11,US,LYV,Live Nation Entertainment,197.55,195.93,1.32
+2026-12-11,US,YUM,Yum! Brands,171.33,169.13,0.7

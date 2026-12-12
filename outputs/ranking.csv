@@ -47,12 +47,12 @@ US,IQV,IQVIA,13
 US,MA,Mastercard,13
 US,VTRS,Viatris,13
 US,AIZ,Assurant,12
+US,AWK,American Water Works,12
 US,BBY,Best Buy,12
 US,DELL,Dell Technologies,12
 US,DIS,Walt Disney Company (The),12
 US,ABBV,AbbVie,11
 US,APA,APA Corporation,11
-US,AWK,American Water Works,11
 US,FAST,Fastenal,11
 US,KDP,Keurig Dr Pepper,11
 US,KO,Coca-Cola Company (The),11
@@ -96,6 +96,7 @@ US,CPAY,Corpay,7
 US,ED,Consolidated Edison,7
 US,GEN,Gen Digital,7
 US,HPE,Hewlett Packard Enterprise,7
+US,LYV,Live Nation Entertainment,7
 US,MRK,Merck & Co.,7
 US,TRGP,Targa Resources,7
 US,ZBRA,Zebra Technologies,7
@@ -112,7 +113,6 @@ US,GILD,Gilead Sciences,6
 US,HST,Host Hotels & Resorts,6
 US,ICE,Intercontinental Exchange,6
 US,ILMN,"Illumina, Inc.",6
-US,LYV,Live Nation Entertainment,6
 US,MET,MetLife,6
 US,NDSN,Nordson Corporation,6
 US,RSG,Republic Services,6
@@ -169,6 +169,7 @@ US,SWKS,Skyworks Solutions,3
 US,TDY,Teledyne Technologies,3
 US,WBD,Warner Bros. Discovery,3
 US,WTW,Willis Towers Watson,3
+US,YUM,Yum! Brands,3
 US,BLK,BlackRock,2
 US,BMY,Bristol Myers Squibb,2
 US,BNY,BNY Mellon,2
@@ -192,7 +193,6 @@ US,SNA,Snap-on,2
 US,STT,State Street Corporation,2
 US,TPR,"Tapestry, Inc.",2
 US,WEC,WEC Energy Group,2
-US,YUM,Yum! Brands,2
 US,ADM,Archer Daniels Midland,1
 US,AFL,Aflac,1
 US,ALL,Allstate,1
