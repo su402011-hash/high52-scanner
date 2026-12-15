@@ -41,13 +41,13 @@ US,TECH,Bio-Techne,14
 US,TMO,Thermo Fisher Scientific,14
 US,A,Agilent Technologies,13
 US,ADP,Automatic Data Processing,13
+US,AWK,American Water Works,13
 US,DRI,Darden Restaurants,13
 US,FTNT,Fortinet,13
 US,IQV,IQVIA,13
 US,MA,Mastercard,13
 US,VTRS,Viatris,13
 US,AIZ,Assurant,12
-US,AWK,American Water Works,12
 US,BBY,Best Buy,12
 US,DELL,Dell Technologies,12
 US,DIS,Walt Disney Company (The),12
@@ -148,6 +148,7 @@ US,SJM,J.M. Smucker Company (The),4
 US,SOLV,Solventum,4
 US,TRV,Travelers Companies (The),4
 US,WRB,W. R. Berkley Corporation,4
+US,YUM,Yum! Brands,4
 US,ACGL,Arch Capital Group,3
 US,CL,Colgate-Palmolive,3
 US,DD,DuPont,3
@@ -169,7 +170,6 @@ US,SWKS,Skyworks Solutions,3
 US,TDY,Teledyne Technologies,3
 US,WBD,Warner Bros. Discovery,3
 US,WTW,Willis Towers Watson,3
-US,YUM,Yum! Brands,3
 US,BLK,BlackRock,2
 US,BMY,Bristol Myers Squibb,2
 US,BNY,BNY Mellon,2
