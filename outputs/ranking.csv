@@ -42,6 +42,7 @@ US,TMO,Thermo Fisher Scientific,14
 US,A,Agilent Technologies,13
 US,ADP,Automatic Data Processing,13
 US,AWK,American Water Works,13
+US,DIS,Walt Disney Company (The),13
 US,DRI,Darden Restaurants,13
 US,FTNT,Fortinet,13
 US,IQV,IQVIA,13
@@ -50,7 +51,6 @@ US,VTRS,Viatris,13
 US,AIZ,Assurant,12
 US,BBY,Best Buy,12
 US,DELL,Dell Technologies,12
-US,DIS,Walt Disney Company (The),12
 US,ABBV,AbbVie,11
 US,APA,APA Corporation,11
 US,FAST,Fastenal,11
@@ -193,6 +193,7 @@ US,SNA,Snap-on,2
 US,STT,State Street Corporation,2
 US,TPR,"Tapestry, Inc.",2
 US,WEC,WEC Energy Group,2
+US,WELL,Welltower,2
 US,ADM,Archer Daniels Midland,1
 US,AFL,Aflac,1
 US,ALL,Allstate,1
@@ -220,6 +221,5 @@ US,ROST,Ross Stores,1
 US,SLB,Schlumberger,1
 US,SN,SharkNinja,1
 US,WAB,Wabtec,1
-US,WELL,Welltower,1
 US,WM,Waste Management,1
 US,ZBH,Zimmer Biomet,1
