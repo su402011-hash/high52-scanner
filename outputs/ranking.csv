@@ -36,6 +36,7 @@ US,CVX,Chevron Corporation,15
 US,MTD,Mettler Toledo,15
 US,V,Visa Inc.,15
 US,BRK-B,Berkshire Hathaway,14
+US,DRI,Darden Restaurants,14
 US,NDAQ,"Nasdaq, Inc.",14
 US,TECH,Bio-Techne,14
 US,TMO,Thermo Fisher Scientific,14
@@ -43,7 +44,6 @@ US,A,Agilent Technologies,13
 US,ADP,Automatic Data Processing,13
 US,AWK,American Water Works,13
 US,DIS,Walt Disney Company (The),13
-US,DRI,Darden Restaurants,13
 US,FTNT,Fortinet,13
 US,IQV,IQVIA,13
 US,MA,Mastercard,13
@@ -51,12 +51,12 @@ US,VTRS,Viatris,13
 US,AIZ,Assurant,12
 US,BBY,Best Buy,12
 US,DELL,Dell Technologies,12
+US,PANW,Palo Alto Networks,12
 US,ABBV,AbbVie,11
 US,APA,APA Corporation,11
 US,FAST,Fastenal,11
 US,KDP,Keurig Dr Pepper,11
 US,KO,Coca-Cola Company (The),11
-US,PANW,Palo Alto Networks,11
 US,PFE,Pfizer,11
 US,TGT,Target Corporation,11
 US,EOG,EOG Resources,10
@@ -69,6 +69,7 @@ US,SCHW,Charles Schwab Corporation,10
 US,VLTO,Veralto,10
 US,XOM,ExxonMobil,10
 US,AAPL,Apple Inc.,9
+US,CDW,CDW Corporation,9
 US,CNC,Centene Corporation,9
 US,DXCM,Dexcom,9
 US,IFF,International Flavors & Fragrances,9
@@ -78,8 +79,8 @@ US,MSI,Motorola Solutions,9
 US,SWK,Stanley Black & Decker,9
 US,VRTX,Vertex Pharmaceuticals,9
 US,WSM,"Williams-Sonoma, Inc.",9
+US,ANET,Arista Networks,8
 US,BAC,Bank of America,8
-US,CDW,CDW Corporation,8
 US,EG,Everest Group,8
 US,EW,Edwards Lifesciences,8
 US,HPQ,HP Inc.,8
@@ -91,7 +92,6 @@ US,WST,West Pharmaceutical Services,8
 US,AJG,Arthur J. Gallagher & Co.,7
 US,AMD,Advanced Micro Devices,7
 US,AMP,Ameriprise Financial,7
-US,ANET,Arista Networks,7
 US,CAH,Cardinal Health,7
 US,CPAY,Corpay,7
 US,ED,Consolidated Edison,7
@@ -202,6 +202,7 @@ US,AMZN,Amazon,1
 US,APH,Amphenol,1
 US,BALL,Ball Corporation,1
 US,CINF,Cincinnati Financial,1
+US,CSCO,Cisco,1
 US,DVA,DaVita,1
 US,FANG,Diamondback Energy,1
 US,GM,General Motors,1
