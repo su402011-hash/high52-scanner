@@ -2,9 +2,9 @@
 JP,4502.T,武田薬品,15
 JP,9432.T,NTT,14
 JP,6098.T,リクルートHD,10
+JP,7267.T,ホンダ,10
 JP,9101.T,日本郵船,10
 JP,4523.T,エーザイ,9
-JP,7267.T,ホンダ,9
 JP,2914.T,JT,8
 JP,4661.T,OLC,8
 JP,8001.T,伊藤忠商事,7
@@ -37,6 +37,7 @@ US,MTD,Mettler Toledo,15
 US,V,Visa Inc.,15
 US,BRK-B,Berkshire Hathaway,14
 US,DRI,Darden Restaurants,14
+US,FTNT,Fortinet,14
 US,NDAQ,"Nasdaq, Inc.",14
 US,TECH,Bio-Techne,14
 US,TMO,Thermo Fisher Scientific,14
@@ -44,7 +45,6 @@ US,A,Agilent Technologies,13
 US,ADP,Automatic Data Processing,13
 US,AWK,American Water Works,13
 US,DIS,Walt Disney Company (The),13
-US,FTNT,Fortinet,13
 US,IQV,IQVIA,13
 US,MA,Mastercard,13
 US,VTRS,Viatris,13
@@ -169,6 +169,7 @@ US,SBUX,Starbucks,3
 US,SWKS,Skyworks Solutions,3
 US,TDY,Teledyne Technologies,3
 US,WBD,Warner Bros. Discovery,3
+US,WELL,Welltower,3
 US,WTW,Willis Towers Watson,3
 US,BLK,BlackRock,2
 US,BMY,Bristol Myers Squibb,2
@@ -194,7 +195,6 @@ US,SNA,Snap-on,2
 US,STT,State Street Corporation,2
 US,TPR,"Tapestry, Inc.",2
 US,WEC,WEC Energy Group,2
-US,WELL,Welltower,2
 US,ADM,Archer Daniels Midland,1
 US,AFL,Aflac,1
 US,ALL,Allstate,1
