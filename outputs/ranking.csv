@@ -1,8 +1,8 @@
 ﻿market,ticker,name,更新回数
 JP,4502.T,武田薬品,15
 JP,9432.T,NTT,14
+JP,7267.T,ホンダ,11
 JP,6098.T,リクルートHD,10
-JP,7267.T,ホンダ,10
 JP,9101.T,日本郵船,10
 JP,4523.T,エーザイ,9
 JP,2914.T,JT,8
@@ -59,6 +59,7 @@ US,KDP,Keurig Dr Pepper,11
 US,KO,Coca-Cola Company (The),11
 US,PFE,Pfizer,11
 US,TGT,Target Corporation,11
+US,ANET,Arista Networks,10
 US,EOG,EOG Resources,10
 US,FFIV,"F5, Inc.",10
 US,HAS,Hasbro,10
@@ -69,7 +70,6 @@ US,SCHW,Charles Schwab Corporation,10
 US,VLTO,Veralto,10
 US,XOM,ExxonMobil,10
 US,AAPL,Apple Inc.,9
-US,ANET,Arista Networks,9
 US,CDW,CDW Corporation,9
 US,CNC,Centene Corporation,9
 US,DXCM,Dexcom,9
@@ -152,6 +152,7 @@ US,WRB,W. R. Berkley Corporation,4
 US,YUM,Yum! Brands,4
 US,ACGL,Arch Capital Group,3
 US,CL,Colgate-Palmolive,3
+US,CSCO,Cisco,3
 US,DD,DuPont,3
 US,DLTR,Dollar Tree,3
 US,EBAY,eBay Inc.,3
@@ -171,12 +172,12 @@ US,SWKS,Skyworks Solutions,3
 US,TDY,Teledyne Technologies,3
 US,WBD,Warner Bros. Discovery,3
 US,WTW,Willis Towers Watson,3
+US,AMT,American Tower,2
 US,BLK,BlackRock,2
 US,BMY,Bristol Myers Squibb,2
 US,BNY,BNY Mellon,2
 US,CFG,Citizens Financial Group,2
 US,CI,Cigna,2
-US,CSCO,Cisco,2
 US,EA,Electronic Arts,2
 US,ELV,Elevance Health,2
 US,EVRG,Evergy,2
@@ -198,7 +199,6 @@ US,WEC,WEC Energy Group,2
 US,ADM,Archer Daniels Midland,1
 US,AFL,Aflac,1
 US,ALL,Allstate,1
-US,AMT,American Tower,1
 US,AMZN,Amazon,1
 US,APH,Amphenol,1
 US,BALL,Ball Corporation,1
@@ -221,6 +221,7 @@ US,PH,Parker Hannifin,1
 US,ROST,Ross Stores,1
 US,SLB,Schlumberger,1
 US,SN,SharkNinja,1
+US,TKO,TKO Group Holdings,1
 US,WAB,Wabtec,1
 US,WM,Waste Management,1
 US,ZBH,Zimmer Biomet,1
