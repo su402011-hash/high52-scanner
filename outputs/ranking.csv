@@ -30,14 +30,14 @@ US,WAT,Waters Corporation,18
 US,BIIB,Biogen,17
 US,RVTY,Revvity,17
 US,BDX,Becton Dickinson,16
+US,FTNT,Fortinet,16
 US,REGN,Regeneron Pharmaceuticals,16
+US,V,Visa Inc.,16
 US,AMGN,Amgen,15
 US,CVX,Chevron Corporation,15
-US,FTNT,Fortinet,15
+US,DIS,Walt Disney Company (The),15
 US,MTD,Mettler Toledo,15
-US,V,Visa Inc.,15
 US,BRK-B,Berkshire Hathaway,14
-US,DIS,Walt Disney Company (The),14
 US,DRI,Darden Restaurants,14
 US,NDAQ,"Nasdaq, Inc.",14
 US,TECH,Bio-Techne,14
@@ -47,19 +47,19 @@ US,ADP,Automatic Data Processing,13
 US,AWK,American Water Works,13
 US,IQV,IQVIA,13
 US,MA,Mastercard,13
+US,PANW,Palo Alto Networks,13
 US,VTRS,Viatris,13
 US,AIZ,Assurant,12
 US,BBY,Best Buy,12
 US,DELL,Dell Technologies,12
-US,PANW,Palo Alto Networks,12
 US,ABBV,AbbVie,11
+US,ANET,Arista Networks,11
 US,APA,APA Corporation,11
 US,FAST,Fastenal,11
 US,KDP,Keurig Dr Pepper,11
 US,KO,Coca-Cola Company (The),11
 US,PFE,Pfizer,11
 US,TGT,Target Corporation,11
-US,ANET,Arista Networks,10
 US,EOG,EOG Resources,10
 US,FFIV,"F5, Inc.",10
 US,HAS,Hasbro,10
@@ -122,12 +122,14 @@ US,HLT,Hilton Worldwide,5
 US,MCK,McKesson,5
 US,URI,United Rentals,5
 US,USB,U.S. Bancorp,5
+US,WELL,Welltower,5
 US,XYZ,"Block, Inc.",5
 US,AME,Ametek,4
 US,APD,Air Products,4
 US,BEN,Franklin Resources,4
 US,CB,Chubb Limited,4
 US,COST,Costco,4
+US,CSCO,Cisco,4
 US,DDOG,Datadog,4
 US,DE,Deere & Company,4
 US,FDS,FactSet,4
@@ -147,12 +149,10 @@ US,ROP,Roper Technologies,4
 US,SJM,J.M. Smucker Company (The),4
 US,SOLV,Solventum,4
 US,TRV,Travelers Companies (The),4
-US,WELL,Welltower,4
 US,WRB,W. R. Berkley Corporation,4
 US,YUM,Yum! Brands,4
 US,ACGL,Arch Capital Group,3
 US,CL,Colgate-Palmolive,3
-US,CSCO,Cisco,3
 US,DD,DuPont,3
 US,DLTR,Dollar Tree,3
 US,EBAY,eBay Inc.,3
