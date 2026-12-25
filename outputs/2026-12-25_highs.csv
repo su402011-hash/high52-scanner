@@ -1,0 +1,15 @@
+﻿date,market,ticker,name,high,close,change_pct
+2026-12-25,JP,9432.T,NTT,183.4,182.2,0.89
+2026-12-24,US,AMT,American Tower,204.29,201.18,0.26
+2026-12-24,US,ANET,Arista Networks,236.19,231.83,2.44
+2026-12-24,US,CSCO,Cisco,133.97,131.09,0.36
+2026-12-24,US,DIS,Walt Disney Company (The),136.63,134.94,2.11
+2026-12-24,US,FTNT,Fortinet,204.5,199.41,1.36
+2026-12-24,US,LYV,Live Nation Entertainment,198.03,195.89,0.77
+2026-12-24,US,MA,Mastercard,685.49,673.37,0.52
+2026-12-24,US,PANW,Palo Alto Networks,506.91,496.6,0.75
+2026-12-24,US,TKO,TKO Group Holdings,227.61,223.87,-0.12
+2026-12-24,US,TMO,Thermo Fisher Scientific,728.27,719.78,0.24
+2026-12-24,US,TRGP,Targa Resources,318.2,311.17,-0.37
+2026-12-24,US,V,Visa Inc.,447.45,440.76,0.46
+2026-12-24,US,WELL,Welltower,266.83,262.81,1.61
